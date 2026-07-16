@@ -1,0 +1,8 @@
+node_modules
+dist
+.vercel
+.DS_Store
+*.local
+
+# original standalone source file, superseded by src/App.jsx
+Jio_Platforms_IPO_Command_Center (2).jsx
